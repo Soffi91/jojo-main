@@ -1,0 +1,141 @@
+.menu-container1,
+.menu-container2,
+.menu-container3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin: 1em;
+  border-radius: var(--border-radius-card);
+  box-shadow: var(--drop-shadow);
+  gap: 0;
+  align-items: center;
+}
+
+.menu-container1 {
+  background-color: var(--color-card-bg-secondary);
+  color: var(--color-secondary-text);
+}
+
+.menu-container2 {
+  background-color: var(--color-card-bg);
+  color: var(--color-bg-text);
+}
+
+.menu-container3 {
+  background-color: var(--color-card-bg-primary);
+  color: var(--color-primary-text);
+}
+.menu-container3 h3 {
+  margin: 1em 0 0.5em 0;
+}
+h1 {
+  text-align: center;
+}
+
+.cocktails {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.carousel {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+}
+
+.carousel-content {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1; /* square like prototype */
+  box-sizing: border-box;
+  padding: 1.5rem;
+}
+
+.item {
+  position: absolute;
+  inset: 0;
+  display: none;
+  margin: 1.5em;
+}
+
+.item.active {
+  display: block;
+}
+
+.item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: var(--border-radius-img);
+  box-shadow: var(--drop-shadow);
+}
+
+.menu-title,
+.price {
+  display: flex;
+  align-items: center;
+  gap: 2em;
+}
+
+.menu-list {
+  margin-left: 1em;
+}
+
+.drink-item p {
+  margin: 0.5em 0 0.5em 0;
+}
+.drink-item h3 {
+  margin-top: 0.5em;
+}
+
+.drink-name {
+  position: absolute;
+  bottom: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+  text-align: center;
+  color: #fff;
+  z-index: 2;
+  white-space: nowrap;
+  font-size: clamp(1.25rem, 3vw, 4rem);
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  color: white;
+  border: none;
+  cursor: pointer;
+  background-color: transparent;
+  font-size: var(--size-h1);
+  transition: background 0.3s ease;
+}
+
+.arrow:hover {
+  color: var(--color-cta1-text);
+}
+
+.arrow.left {
+  left: 3rem;
+}
+
+.arrow.right {
+  right: 3rem;
+}
+
+@media (width < 800px) {
+  .menu-container1,
+  .menu-container2,
+  .menu-container3 {
+    grid-template-columns: 1fr;
+  }
+  .menu-container2 .carousel {
+    order: 2;
+  }
+  .menu-title {
+    margin-top: 1em;
+  }
+}
